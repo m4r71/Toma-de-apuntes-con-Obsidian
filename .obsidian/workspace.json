@@ -1,0 +1,191 @@
+{
+  "main": {
+    "id": "48fbc297c6387bdf",
+    "type": "split",
+    "children": [
+      {
+        "id": "0544b25dd4f21092",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "66f49d1a7df34e71",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nueva pestaña"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2559ebcdc10007af",
+    "type": "split",
+    "children": [
+      {
+        "id": "2fc83ec68b7f12e1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "96e489c7d652370e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "33b2282b69cdf815",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          },
+          {
+            "id": "21dc0dc7ae863c0d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 247.5
+  },
+  "right": {
+    "id": "fe8feccd28ffd961",
+    "type": "split",
+    "children": [
+      {
+        "id": "ddcb0e7da5bf1ac7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c184adbf40ae3937",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "6055bb2405155c62",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "91ebb45548f82562",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "87956e97bfc0c651",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "21dc0dc7ae863c0d",
+  "lastOpenFiles": [
+    "  Tareas.md",
+    "󰐏  Gestores de contenido.md",
+    "Toma de apuntes con Obsidian",
+    "Sin título 1.canvas",
+    "Sin título.canvas",
+    "  Indice.md",
+    "  Herramientas.md",
+    "Captura de pantalla_20251213_134929.png",
+    "󰆒  Gestores de contenido/  Joomla/Joomla.md",
+    "󰆒  Gestores de contenido/  Drupal/Drupal.md",
+    "󰆒  Gestores de contenido/  Magento/Magento.md",
+    "󰆒  Gestores de contenido/  Wordpress/XMLRPC.md",
+    "󰆒  Gestores de contenido/  Wordpress/Wpscan.md",
+    "󰆒  Gestores de contenido/  Wordpress/WordPress.md",
+    "Bienvenido.md",
+    "󰆒  Gestores de contenido/  Magento",
+    "󰆒  Gestores de contenido/  Drupal",
+    "󰆒  Gestores de contenido/  Joomla",
+    "󰆒  Gestores de contenido/  Wordpress",
+    "󰆒  Gestores de contenido",
+    "2025-12-13.md",
+    "Sin título.base"
+  ]
+}
